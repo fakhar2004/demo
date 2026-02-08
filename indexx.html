@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy 1 Year Anniversary ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            color: #fff;
+            padding: 50px;
+        }
+        h1 {
+            font-size: 3em;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 30px;
+            border-radius: 20px;
+            max-width: 600px;
+            margin: auto;
+        }
+        button {
+            padding: 15px 25px;
+            font-size: 1em;
+            border: none;
+            border-radius: 25px;
+            background: #ff4d6d;
+            color: white;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        button:hover {
+            background: #ff1e4d;
+        }
+        #surprise {
+            display: none;
+            margin-top: 20px;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>💖 Happy 1 Year Anniversary 💖</h1>
+
+    <div class="card">
+        <p>
+            To the most amazing girl,<br><br>
+            One year with you feels like a beautiful dream.
+            Thank you for the laughs, the support, and the memories.
+            I’m really grateful for you ❤️
+        </p>
+
+        <button onclick="showSurprise()">Click for a surprise 🎁</button>
+
+        <div id="surprise">
+            🌹 I choose you. Today. Tomorrow. Always. 🌹
+        </div>
+    </div>
+
+    <script>
+        function showSurprise() {
+            document.getElementById("surprise").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
